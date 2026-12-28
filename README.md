@@ -1,2 +1,12 @@
-# Star-Closet
-Star Closet is a digital wardrobe app that helps you organize your clothes, create outfits, and rediscover what you already own.
+# Star Closet
+
+A luxury Western e-commerce storefront for fashion, celebrity art, wedding rings, memberships, checkout, order tracking, and account management.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Built with React, TypeScript, Vite, and Tailwind CSS.

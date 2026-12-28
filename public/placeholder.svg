@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8cbb7"/>
+      <stop offset="1" stop-color="#a98d68"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="450" cy="430" r="220" fill="#3b241b" opacity=".12"/>
+  <path d="M260 760c40-210 150-340 190-340s150 130 190 340H260z" fill="#3b241b" opacity=".78"/>
+  <path d="M320 760c20-130 65-250 130-250s110 120 130 250H320z" fill="#f4efe6" opacity=".38"/>
+  <text x="450" y="900" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="34" letter-spacing="12">STAR CLOSET</text>
+</svg>
