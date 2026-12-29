@@ -28,8 +28,18 @@ const products: Product[] = [
   { id: 8, name: 'Brown Alligator Roper', category: 'Boots', price: 520, brand: 'Lucchese', rating: 4.8, badge: 'Exclusive', image: '/placeholder.svg' },
   { id: 9, name: 'Midnight Portrait', category: 'Art Works', price: 2400, brand: 'Elena Ross', rating: 5, image: '/placeholder.svg' },
   { id: 10, name: 'Golden Hour No. 7', category: 'Art Works', price: 1850, brand: 'James Cole', rating: 4.9, image: '/placeholder.svg' },
-  { id: 11, name: 'The Monarch Ring', category: 'Wedding Rings', price: 6800, brand: 'Star Atelier', rating: 5, badge: 'Bridal', image: '/placeholder.svg' },
-  { id: 12, name: 'Dakota Diamond Band', category: 'Wedding Rings', price: 4200, brand: 'Star Atelier', rating: 4.9, image: '/placeholder.svg' },
+  { id: 11, name: 'Celeste Halo Ring', category: 'Wedding Rings', price: 6800, brand: 'Star Atelier', rating: 5, badge: 'Bridal', image: '/ring-halo.svg' },
+  { id: 12, name: 'Dakota Diamond Band', category: 'Wedding Rings', price: 4200, brand: 'Star Atelier', rating: 4.9, image: '/ring-band.svg' },
+  { id: 13, name: 'Monarch Solitaire', category: 'Wedding Rings', price: 7950, brand: 'Star Atelier', rating: 5, badge: 'Signature', image: '/ring-solitaire.svg' },
+  { id: 14, name: 'Heritage Platinum Ring', category: 'Wedding Rings', price: 5200, brand: 'North & Gold', rating: 4.9, image: '/ring-platinum.svg' },
+  { id: 15, name: 'Rose Dawn Ring', category: 'Wedding Rings', price: 3500, brand: 'Star Atelier', rating: 4.8, badge: 'New', image: '/ring-roset.svg' },
+  { id: 16, name: 'Midnight Sapphire Ring', category: 'Wedding Rings', price: 9200, brand: 'Maison Bleu', rating: 5, badge: 'Exclusive', image: '/ring-sapphire.svg' },
+  { id: 17, name: 'Luna Pavé Eternity', category: 'Wedding Rings', price: 4650, brand: 'Celestial', rating: 4.9, image: '/ring-band.svg' },
+  { id: 18, name: 'Crown Diamond Ring', category: 'Wedding Rings', price: 11200, brand: 'Star Atelier', rating: 5, image: '/ring-halo.svg' },
+  { id: 19, name: 'Pearl of Paris', category: 'Wedding Rings', price: 2850, brand: 'Maison Bleu', rating: 4.7, image: '/ring-solitaire.svg' },
+  { id: 20, name: 'Evergreen Platinum Band', category: 'Wedding Rings', price: 3900, brand: 'North & Gold', rating: 4.8, image: '/ring-platinum.svg' },
+  { id: 21, name: 'Blush Halo Ring', category: 'Wedding Rings', price: 5750, brand: 'Star Atelier', rating: 4.9, image: '/ring-roset.svg' },
+  { id: 22, name: 'Royal Blue Ring', category: 'Wedding Rings', price: 14800, brand: 'Maison Bleu', rating: 5, badge: 'Collector', image: '/ring-sapphire.svg' },
 ]
 
 const money = (value: number) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(value)
@@ -105,7 +115,7 @@ function Home({ addToCart }: { addToCart: (p: Product) => void }) {
         <div className="category-grid">
           <Link className="category-card tall" to="/clothes"><img src="/placeholder.svg" alt="Western clothing" /><div><span>01</span><h3>Western Wear</h3><p>Crafted for the open road</p></div></Link>
           <Link className="category-card" to="/art"><img src="/placeholder.svg" alt="Celebrity art" /><div><span>02</span><h3>Celebrity Art</h3><p>One-of-one originals</p></div></Link>
-          <Link className="category-card" to="/rings"><img src="/placeholder.svg" alt="Wedding rings" /><div><span>03</span><h3>Wedding Rings</h3><p>Forever begins here</p></div></Link>
+          <Link className="category-card" to="/rings"><img src="/ring-halo.svg" alt="Wedding rings" /><div><span>03</span><h3>Wedding Rings</h3><p>Forever begins here</p></div></Link>
         </div>
       </section>
       <section className="section cream">
