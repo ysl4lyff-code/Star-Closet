@@ -23,7 +23,7 @@ const products: Product[] = [
   { id: 3, name: 'Heritage Straw Hat', category: 'Cowboy Hats', price: 145, brand: 'Cattleman', rating: 4.7, image: '/placeholder.svg' },
   { id: 4, name: 'Pearl Snap Western Shirt', category: 'Shirts', price: 125, brand: 'Rancher', rating: 4.9, badge: 'New', image: '/placeholder.svg' },
   { id: 5, name: 'Indigo Denim Workshirt', category: 'Shirts', price: 98, brand: 'Wrangler', rating: 4.6, image: '/placeholder.svg' },
-  { id: 6, name: 'Antique Suede Fringe Jacket', category: 'Celebrity Wears', price: 680, brand: 'Studio 54', rating: 5, badge: 'Limited', image: '/placeholder.svg' },
+  { id: 6, name: 'Antique Suede Fringe Jacket', category: 'Celebrity Wears', price: 680, brand: 'Studio 54', rating: 5, badge: 'Limited', image: 'https://i.postimg.cc/9QBLMv3W/file-00000000dbdc9210b127b447dd409cf5.png' },
   { id: 7, name: 'Legendary Leather Boots', category: 'Boots', price: 340, brand: 'Tecovas', rating: 4.9, image: '/placeholder.svg' },
   { id: 8, name: 'Brown Alligator Roper', category: 'Boots', price: 520, brand: 'Lucchese', rating: 4.8, badge: 'Exclusive', image: '/placeholder.svg' },
   { id: 9, name: 'Midnight Portrait', category: 'Art Works', price: 2400, brand: 'Elena Ross', rating: 5, image: '/placeholder.svg' },
