@@ -21,7 +21,7 @@ const products: Product[] = [
   { id: 1, name: 'Black Felt Rancher', category: 'Cowboy Hats', price: 185, brand: 'Stetson', rating: 4.9, badge: 'Bestseller', image: 'https://i.postimg.cc/CLcWrB12/file-00000000228092109d45b28c00b0b6e5.png' },
   { id: 2, name: 'Sage Open-Crown Hat', category: 'Cowboy Hats', price: 220, brand: 'Resistol', rating: 4.8, image: 'https://i.postimg.cc/qMVp8ZqR/file-0000000084949246a371702663a7223d.png' },
   { id: 3, name: 'Heritage Straw Hat', category: 'Cowboy Hats', price: 145, brand: 'Cattleman', rating: 4.7, image: 'https://i.postimg.cc/G3P55Mzc/file-000000005ed49210b6146e1eec2d688b.png' },
-  { id: 4, name: 'Pearl Snap Western Shirt', category: 'Shirts', price: 125, brand: 'Rancher', rating: 4.9, badge: 'New', image: '/placeholder.svg' },
+  { id: 4, name: 'Pearl Snap Western Shirt', category: 'Shirts', price: 125, brand: 'Rancher', rating: 4.9, badge: 'New', image: 'https://i.postimg.cc/8CH73gFW/file-00000000b29491f4a02a68cf7de90c80.png' },
   { id: 5, name: 'Indigo Denim Workshirt', category: 'Shirts', price: 98, brand: 'Wrangler', rating: 4.6, image: '/placeholder.svg' },
   { id: 6, name: 'Antique Suede Fringe Jacket', category: 'Celebrity Wears', price: 680, brand: 'Studio 54', rating: 5, badge: 'Limited', image: 'https://i.postimg.cc/9QBLMv3W/file-00000000dbdc9210b127b447dd409cf5.png' },
   { id: 7, name: 'Legendary Leather Boots', category: 'Boots', price: 340, brand: 'Tecovas', rating: 4.9, image: 'https://i.postimg.cc/W4vPLRGm/file-00000000d09891f4879ec71839687ddf.png' },
