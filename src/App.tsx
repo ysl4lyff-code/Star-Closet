@@ -18,7 +18,7 @@ type Product = {
 }
 
 const products: Product[] = [
-  { id: 1, name: 'Black Felt Rancher', category: 'Cowboy Hats', price: 185, brand: 'Stetson', rating: 4.9, badge: 'Bestseller', image: '/placeholder.svg' },
+  { id: 1, name: 'Black Felt Rancher', category: 'Cowboy Hats', price: 185, brand: 'Stetson', rating: 4.9, badge: 'Bestseller', image: 'https://i.postimg.cc/CLcWrB12/file-00000000228092109d45b28c00b0b6e5.png' },
   { id: 2, name: 'Sage Open-Crown Hat', category: 'Cowboy Hats', price: 220, brand: 'Resistol', rating: 4.8, image: '/placeholder.svg' },
   { id: 3, name: 'Heritage Straw Hat', category: 'Cowboy Hats', price: 145, brand: 'Cattleman', rating: 4.7, image: '/placeholder.svg' },
   { id: 4, name: 'Pearl Snap Western Shirt', category: 'Shirts', price: 125, brand: 'Rancher', rating: 4.9, badge: 'New', image: '/placeholder.svg' },
