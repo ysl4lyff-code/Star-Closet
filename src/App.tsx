@@ -26,7 +26,7 @@ const products: Product[] = [
   { id: 6, name: 'Antique Suede Fringe Jacket', category: 'Celebrity Wears', price: 680, brand: 'Studio 54', rating: 5, badge: 'Limited', image: 'https://i.postimg.cc/9QBLMv3W/file-00000000dbdc9210b127b447dd409cf5.png' },
   { id: 7, name: 'Legendary Leather Boots', category: 'Boots', price: 340, brand: 'Tecovas', rating: 4.9, image: 'https://i.postimg.cc/W4vPLRGm/file-00000000d09891f4879ec71839687ddf.png' },
   { id: 8, name: 'Brown Alligator Roper', category: 'Boots', price: 520, brand: 'Lucchese', rating: 4.8, badge: 'Exclusive', image: 'https://i.postimg.cc/hvxH3pX9/file-0000000061e091f4902cf894a8f381ab.png' },
-  { id: 9, name: 'Midnight Portrait', category: 'Art Works', price: 2400, brand: 'Elena Ross', rating: 5, image: '/placeholder.svg' },
+  { id: 9, name: 'Midnight Portrait', category: 'Art Works', price: 2400, brand: 'Elena Ross', rating: 5, image: 'https://i.postimg.cc/LsHWRjX5/file-00000000675492109e8025f25209c012.png' },
   { id: 10, name: 'Golden Hour No. 7', category: 'Art Works', price: 1850, brand: 'James Cole', rating: 4.9, image: '/placeholder.svg' },
   { id: 11, name: 'Celeste Halo Ring', category: 'Wedding Rings', price: 6800, brand: 'Star Atelier', rating: 5, badge: 'Bridal', image: '/ring-halo.svg' },
   { id: 12, name: 'Dakota Diamond Band', category: 'Wedding Rings', price: 4200, brand: 'Star Atelier', rating: 4.9, image: '/ring-band.svg' },
