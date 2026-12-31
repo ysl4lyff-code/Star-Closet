@@ -35,7 +35,7 @@ const products: Product[] = [
   { id: 15, name: 'Rose Dawn Ring', category: 'Wedding Rings', price: 3500, brand: 'Star Atelier', rating: 4.8, badge: 'New', image: 'https://i.postimg.cc/Kz6Z77jT/file-00000000eaa4921097f452c8b6c688ef.png' },
   { id: 16, name: 'Midnight Sapphire Ring', category: 'Wedding Rings', price: 9200, brand: 'Maison Bleu', rating: 5, badge: 'Exclusive', image: 'https://i.postimg.cc/XNBqZqqJ/file-00000000881891f4bef4f3df8c4800d5.png' },
   { id: 17, name: 'Luna Pavé Eternity', category: 'Wedding Rings', price: 4650, brand: 'Celestial', rating: 4.9, image: 'https://i.postimg.cc/cCBVKf8c/file-0000000036089210a1139542990db041.png' },
-  { id: 18, name: 'Crown Diamond Ring', category: 'Wedding Rings', price: 11200, brand: 'Star Atelier', rating: 5, image: '/ring-halo.svg' },
+  { id: 18, name: 'Crown Diamond Ring', category: 'Wedding Rings', price: 11200, brand: 'Star Atelier', rating: 5, image: 'https://i.postimg.cc/d0Zp2byG/file-00000000829491f4aef51369482b1a8a.png' },
   { id: 19, name: 'Pearl of Paris', category: 'Wedding Rings', price: 2850, brand: 'Maison Bleu', rating: 4.7, image: '/ring-solitaire.svg' },
   { id: 20, name: 'Evergreen Platinum Band', category: 'Wedding Rings', price: 3900, brand: 'North & Gold', rating: 4.8, image: 'https://i.postimg.cc/VLS6C6Nb/file-000000008b989243891f08a851566514.png' },
   { id: 21, name: 'Blush Halo Ring', category: 'Wedding Rings', price: 5750, brand: 'Star Atelier', rating: 4.9, image: '/ring-roset.svg' },
