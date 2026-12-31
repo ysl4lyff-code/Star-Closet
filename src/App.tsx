@@ -32,7 +32,7 @@ const products: Product[] = [
   { id: 12, name: 'Dakota Diamond Band', category: 'Wedding Rings', price: 4200, brand: 'Star Atelier', rating: 4.9, image: 'https://i.postimg.cc/Wb1KQGdT/file-00000000dc4891f483658ee3faa43cc8.png' },
   { id: 13, name: 'Monarch Solitaire', category: 'Wedding Rings', price: 7950, brand: 'Star Atelier', rating: 5, badge: 'Signature', image: 'https://i.postimg.cc/nc5XRmWW/file-00000000f8b49210860971cc97f63c2e.png' },
   { id: 14, name: 'Heritage Platinum Ring', category: 'Wedding Rings', price: 5200, brand: 'North & Gold', rating: 4.9, image: 'https://i.postimg.cc/mkmH26Vn/file-00000000b8649243ab4902754abfbce6.png' },
-  { id: 15, name: 'Rose Dawn Ring', category: 'Wedding Rings', price: 3500, brand: 'Star Atelier', rating: 4.8, badge: 'New', image: '/ring-roset.svg' },
+  { id: 15, name: 'Rose Dawn Ring', category: 'Wedding Rings', price: 3500, brand: 'Star Atelier', rating: 4.8, badge: 'New', image: 'https://i.postimg.cc/Kz6Z77jT/file-00000000eaa4921097f452c8b6c688ef.png' },
   { id: 16, name: 'Midnight Sapphire Ring', category: 'Wedding Rings', price: 9200, brand: 'Maison Bleu', rating: 5, badge: 'Exclusive', image: 'https://i.postimg.cc/XNBqZqqJ/file-00000000881891f4bef4f3df8c4800d5.png' },
   { id: 17, name: 'Luna Pavé Eternity', category: 'Wedding Rings', price: 4650, brand: 'Celestial', rating: 4.9, image: '/ring-band.svg' },
   { id: 18, name: 'Crown Diamond Ring', category: 'Wedding Rings', price: 11200, brand: 'Star Atelier', rating: 5, image: '/ring-halo.svg' },
