@@ -30,7 +30,7 @@ const products: Product[] = [
   { id: 10, name: 'Golden Hour No. 7', category: 'Art Works', price: 1850, brand: 'James Cole', rating: 4.9, image: 'https://i.postimg.cc/ZnFf1RSn/file-000000001da891f49b95ad515d645604.png' },
   { id: 11, name: 'Celeste Halo Ring', category: 'Wedding Rings', price: 6800, brand: 'Star Atelier', rating: 5, badge: 'Bridal', image: 'https://i.postimg.cc/BZHQjGgr/file-00000000fdc491f4b97e05d3f68b352f.png' },
   { id: 12, name: 'Dakota Diamond Band', category: 'Wedding Rings', price: 4200, brand: 'Star Atelier', rating: 4.9, image: 'https://i.postimg.cc/Wb1KQGdT/file-00000000dc4891f483658ee3faa43cc8.png' },
-  { id: 13, name: 'Monarch Solitaire', category: 'Wedding Rings', price: 7950, brand: 'Star Atelier', rating: 5, badge: 'Signature', image: 'https://i.postimg.cc/y6Qn3w8X/file-0000000044ec91f4a2df6a1e2d898685.png' },
+  { id: 13, name: 'Monarch Solitaire', category: 'Wedding Rings', price: 7950, brand: 'Star Atelier', rating: 5, badge: 'Signature', image: 'https://i.postimg.cc/nc5XRmWW/file-00000000f8b49210860971cc97f63c2e.png' },
   { id: 14, name: 'Heritage Platinum Ring', category: 'Wedding Rings', price: 5200, brand: 'North & Gold', rating: 4.9, image: 'https://i.postimg.cc/mkmH26Vn/file-00000000b8649243ab4902754abfbce6.png' },
   { id: 15, name: 'Rose Dawn Ring', category: 'Wedding Rings', price: 3500, brand: 'Star Atelier', rating: 4.8, badge: 'New', image: '/ring-roset.svg' },
   { id: 16, name: 'Midnight Sapphire Ring', category: 'Wedding Rings', price: 9200, brand: 'Maison Bleu', rating: 5, badge: 'Exclusive', image: '/ring-sapphire.svg' },
