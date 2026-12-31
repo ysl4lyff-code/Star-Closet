@@ -37,7 +37,7 @@ const products: Product[] = [
   { id: 17, name: 'Luna Pavé Eternity', category: 'Wedding Rings', price: 4650, brand: 'Celestial', rating: 4.9, image: '/ring-band.svg' },
   { id: 18, name: 'Crown Diamond Ring', category: 'Wedding Rings', price: 11200, brand: 'Star Atelier', rating: 5, image: '/ring-halo.svg' },
   { id: 19, name: 'Pearl of Paris', category: 'Wedding Rings', price: 2850, brand: 'Maison Bleu', rating: 4.7, image: '/ring-solitaire.svg' },
-  { id: 20, name: 'Evergreen Platinum Band', category: 'Wedding Rings', price: 3900, brand: 'North & Gold', rating: 4.8, image: '/ring-platinum.svg' },
+  { id: 20, name: 'Evergreen Platinum Band', category: 'Wedding Rings', price: 3900, brand: 'North & Gold', rating: 4.8, image: 'https://i.postimg.cc/VLS6C6Nb/file-000000008b989243891f08a851566514.png' },
   { id: 21, name: 'Blush Halo Ring', category: 'Wedding Rings', price: 5750, brand: 'Star Atelier', rating: 4.9, image: '/ring-roset.svg' },
   { id: 22, name: 'Royal Blue Ring', category: 'Wedding Rings', price: 14800, brand: 'Maison Bleu', rating: 5, badge: 'Collector', image: '/ring-sapphire.svg' },
 ]
